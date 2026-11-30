@@ -1,0 +1,11 @@
+Build/update my personal portfolio in Bolt using the included index.html and documents as the content source. I am Vaibhav Singh Byavat, a first-year B.Sc. (Hons.) Biotechnology student at JECRC University, Jaipur. Keep a premium dark navy/black and blue-accent style, clean typography, responsive mobile layout and navigation.
+Include: Home, About Me, Education, self-directed project work (not formal employment), Projects, beginner-level Skills & Learning Areas, Contact, Resume and Cover Letter tabs.
+Use ONLY these real projects and links:
+BioLearn – Lab Academy: https://biolearn-lab-academy.lovable.app
+BioQuiz AI: https://dreamy-boba-d1c4f8.netlify.app
+Botpress assistant: https://cdn.botpress.cloud/webchat/v5.0/shareable.html?configUrl=https://files.bpcontent.cloud/2026/10/26/17/20261026175516-F0UJ8CMJ.json
+Current live Vercel portfolio: https://biotech-student-portfolio-chi.vercel.app/
+GitHub profile: https://github.com/iamvaibhavsinghbyavat-droid
+GitHub repository: https://github.com/iamvaibhavsinghbyavat-droid/biotech-student-portfolio
+LinkedIn: https://www.linkedin.com/in/vaibhav-singh-997733424
+All external links must open in a new tab. Ensure mobile menu and Resume/Cover Letter tabs work. Include the supplied PDF files and editable resume download. Do not invent Gmail, phone, qualifications, marks, certificates, internships, employment, expected graduation year, projects or expert-level skills. Ask me for my preferred public Gmail before adding an email card. Preview, test all buttons and document links, then let me approve before publishing to a Bolt-hosted .bolt.host URL.
